@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — TrailMemo</title>
+  <style>
+    :root {
+      --bg: #F7F6F2;
+      --card: #FFFFFF;
+      --border: #ECEAE2;
+      --text: #18181B;
+      --muted: #52525B;
+      --accent: #2E7D5B;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
+    .brand span { color: var(--accent); }
+    .lang-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { font-size: 26px; margin-bottom: 8px; }
+    .lead { font-size: 15px; color: var(--muted); margin-bottom: 24px; }
+    h2 { font-size: 17px; margin: 22px 0 8px; color: var(--accent); }
+    p { font-size: 15px; margin-bottom: 10px; }
+    .faq-item {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-item:last-of-type { border-bottom: none; }
+    .faq-q { font-weight: 600; margin-bottom: 4px; }
+    .contact-box {
+      margin-top: 20px;
+      padding: 16px 18px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Trail<span>Memo</span></div>
+      <button class="lang-btn" id="langToggle" onclick="toggleLang()">中文</button>
+    </header>
+
+    <!-- English Version -->
+    <main class="card" id="content-en">
+      <h1>TrailMemo Support</h1>
+      <p class="lead">Need help with trail maps, GPS recording, or your account? We're here to help.</p>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <p class="faq-q">Do I need an account to browse trails?</p>
+        <p>No. You can explore curated trails, view 3D terrain, check trailhead weather, and record hikes locally without signing in. An account is only needed if you want to back up and sync your hike memories across devices.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">Why does TrailMemo request background location during a hike?</p>
+        <p>Background location ensures your GPS track continues recording accurately and off-route alerts stay active when your iPhone screen is locked. Tracking stops automatically once you pause or finish your hike.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">How do I delete my account and cloud data?</p>
+        <p>Open TrailMemo, go to <strong>Settings → Account</strong>, and select <strong>Delete Account</strong>. You can also email us below and we will process your deletion request promptly.</p>
+      </div>
+
+      <div class="contact-box">
+        <h2 style="margin-top:0;">Contact Support</h2>
+        <p style="margin-bottom:0;">Email us at <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a> with your device model, iOS version, and a brief description of your question. We typically respond within 1–2 business days.</p>
+      </div>
+    </main>
+
+    <!-- Chinese Version -->
+    <main class="card hidden" id="content-zh">
+      <h1>TrailMemo 技术支持</h1>
+      <p class="lead">如果您在使用步道地图、GPS 轨迹记录或账号同步时遇到任何问题，欢迎随时联系我们。</p>
+
+      <h2>常见问题</h2>
+
+      <div class="faq-item">
+        <p class="faq-q">不登录账号可以浏览路线吗？</p>
+        <p>可以。您无需登录即可浏览精选步道、查看 3D 地形与起点天气，并在本地记录徒步轨迹。只有在需要将个人徒步回忆备份并跨设备同步到云端时，才需要登录账号。</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">为什么徒步时需要后台定位权限？</p>
+        <p>开启后台定位可确保您在锁屏或将手机放入口袋时，GPS 轨迹记录不会中断且偏离提醒保持生效。一旦您暂停或结束徒步，后台定位会立即停止。</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">如何删除我的账号与云端数据？</p>
+        <p>您可以在应用内前往 <strong>设置 → 账号</strong> 选择注销账号；也可以发送邮件至下方支持邮箱，我们会尽快为您处理删除请求。</p>
+      </div>
+
+      <div class="contact-box">
+        <h2 style="margin-top:0;">联系我们</h2>
+        <p style="margin-bottom:0;">请发送邮件至 <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>，并附上您的设备型号、iOS 版本与问题说明，我们通常会在 1–2 个工作日内回复。</p>
+      </div>
+    </main>
+
+    <footer>
+      © 2026 TrailMemo · <a href="./privacy.html">Privacy Policy / 隐私政策</a>
+    </footer>
+  </div>
+
+  <script>
+    let currentLang = 'en';
+    function toggleLang() {
+      currentLang = currentLang === 'en' ? 'zh' : 'en';
+      document.getElementById('content-en').classList.toggle('hidden', currentLang !== 'en');
+      document.getElementById('content-zh').classList.toggle('hidden', currentLang !== 'zh');
+      document.getElementById('langToggle').textContent = currentLang === 'en' ? '中文' : 'English';
+    }
+  </script>
+</body>
+</html>
