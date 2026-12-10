@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — TrailMemo</title>
+  <style>
+    :root {
+      --bg: #F7F6F2;
+      --card: #FFFFFF;
+      --border: #ECEAE2;
+      --text: #18181B;
+      --muted: #52525B;
+      --accent: #2E7D5B;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .brand span { color: var(--accent); }
+    .lang-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 { font-size: 26px; margin-bottom: 6px; }
+    .updated { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    h2 { font-size: 17px; margin: 22px 0 8px; color: var(--accent); }
+    p, li { font-size: 15px; color: var(--text); margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Trail<span>Memo</span></div>
+      <button class="lang-btn" id="langToggle" onclick="toggleLang()">中文</button>
+    </header>
+
+    <!-- English Version -->
+    <main class="card" id="content-en">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective Date: December 2026</p>
+
+      <p>TrailMemo ("we", "our", or "the App") respects your privacy. This Privacy Policy explains what information TrailMemo collects, how we use it, and the choices you have.</p>
+
+      <h2>1. Information We Collect</h2>
+      <ul>
+        <li><strong>Account Information (Optional):</strong> You can browse curated trails without creating an account. If you choose to sign in using Email, Sign in with Apple, or Google Sign-In for cloud sync, we store your email address, display name, and authentication identifier.</li>
+        <li><strong>Location Data:</strong> With your permission, we access your foreground location to show nearby trails and your position on the map. Background location is accessed <strong>only</strong> when you actively start recording a hike ("Start Hike") to maintain continuous GPS tracking and off-route alerts while your screen is locked, and stops immediately when you pause or end your hike.</li>
+        <li><strong>Photos &amp; Hike Memories:</strong> With your permission, you may select photos from your library to attach to your hike timeline and map memories. Photos and hike logs are stored locally on your device and synced to your private cloud account only if you are signed in.</li>
+      </ul>
+
+      <h2>2. How We Use Information</h2>
+      <ul>
+        <li>To display nearby trails, 3D terrain, and trailhead weather forecasts.</li>
+        <li>To record your GPS tracks, elevation gain, pace, and photo-pinned hike memories.</li>
+        <li>To back up and sync your personal hike records across devices when you sign in.</li>
+      </ul>
+      <p>We do <strong>not</strong> sell your personal data, and we do <strong>not</strong> use your data for third-party advertising or cross-app tracking.</p>
+
+      <h2>3. Third-Party Services &amp; Open Data</h2>
+      <p>TrailMemo uses trusted infrastructure and open data providers to deliver core features:</p>
+      <ul>
+        <li><strong>Cloud Authentication &amp; Storage:</strong> Secure user authentication and private cloud backup of your hike logs.</li>
+        <li><strong>Maps, Weather &amp; Imagery:</strong> Trail geometries and basemaps from OpenStreetMap contributors (ODbL), trailhead weather from Open-Meteo, and landmark photos from Wikimedia Commons.</li>
+      </ul>
+
+      <h2>4. Data Retention &amp; Account Deletion</h2>
+      <p>Your local hike logs remain on your device until you delete them or uninstall the App. If you have an account, you may delete your hike records or permanently delete your account and all associated cloud data directly within the App (<strong>Settings → Account</strong>) or by contacting us at <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>.</p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>TrailMemo is not directed to children under 13, and we do not knowingly collect personal information from children under 13.</p>
+
+      <h2>6. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy or your data, please contact us at <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>.</p>
+    </main>
+
+    <!-- Chinese Version -->
+    <main class="card hidden" id="content-zh">
+      <h1>隐私政策</h1>
+      <p class="updated">生效日期：2026 年 12 月</p>
+
+      <p>TrailMemo（以下简称“本应用”或“我们”）非常重视您的隐私。本隐私政策旨在说明本应用会收集哪些信息、如何使用这些信息以及您享有的权利。</p>
+
+      <h2>1. 我们收集的信息</h2>
+      <ul>
+        <li><strong>账号信息（可选）：</strong>您无需注册或登录即可浏览精选步道。如果您选择通过邮箱、Apple 登录或 Google 登录以开启云端同步，我们会存储您的电子邮箱、显示名称及账号唯一标识。</li>
+        <li><strong>位置信息：</strong>在获得您的授权后，我们会使用前台定位为您展示附近步道及地图当前位置。后台定位<strong>仅在您主动点击“开始徒步（Start Hike）”</strong>时启用，用于在锁屏状态下持续记录 GPS 轨迹并提供偏离路线提醒；当您暂停或结束徒步后，后台定位会立即停止。</li>
+        <li><strong>照片与徒步回忆：</strong>在获得您的授权后，您可以从相册选择照片关联至徒步时间线与地图回忆。您的徒步记录默认保存在本地设备，仅在您登录账号时按需同步至您的个人私有云端空间。</li>
+      </ul>
+
+      <h2>2. 信息的使用方式</h2>
+      <ul>
+        <li>展示附近精选路线、3D 地形与步道起点天气参考。</li>
+        <li>记录您的徒步 GPS 轨迹、爬升、配速与照片回忆。</li>
+        <li>在您登录账号后，为您的个人徒步记录提供跨设备云端备份与同步。</li>
+      </ul>
+      <p>我们<strong>不会</strong>出售您的个人数据，也不会将您的数据用于第三方广告推送或跨应用追踪。</p>
+
+      <h2>3. 第三方服务与开放数据</h2>
+      <ul>
+        <li><strong>云端认证与存储服务：</strong>用于提供安全的账号登录验证及个人徒步记录的私有云端备份。</li>
+        <li><strong>地图、天气与图库来源：</strong>路线几何与底图数据来自 OpenStreetMap 贡献者（ODbL 协议），起点天气来自 Open-Meteo，地标风景照片来自 Wikimedia Commons。</li>
+      </ul>
+
+      <h2>4. 数据保留与账号注销</h2>
+      <p>本地徒步记录会保留在您的设备上，直至您手动删除或卸载本应用。如果您已注册账号，可随时在应用内（<strong>设置 → 账号</strong>）删除单条记录或永久注销账号及全部个人云端数据，也可发送邮件至 <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a> 申请协助删除。</p>
+
+      <h2>5. 未成年人保护</h2>
+      <p>本应用并非面向 13 周岁以下儿童设计，我们不会有意收集 13 周岁以下儿童的个人信息。</p>
+
+      <h2>6. 联系我们</h2>
+      <p>如您对本隐私政策或个人数据处理有任何疑问，请通过邮件联系我们：<a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>。</p>
+    </main>
+
+    <footer>
+      © 2026 TrailMemo · <a href="./support.html">Support / 技术支持</a>
+    </footer>
+  </div>
+
+  <script>
+    let currentLang = 'en';
+    function toggleLang() {
+      currentLang = currentLang === 'en' ? 'zh' : 'en';
+      document.getElementById('content-en').classList.toggle('hidden', currentLang !== 'en');
+      document.getElementById('content-zh').classList.toggle('hidden', currentLang !== 'zh');
+      document.getElementById('langToggle').textContent = currentLang === 'en' ? '中文' : 'English';
+    }
+  </script>
+</body>
+</html>
